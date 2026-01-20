@@ -1,0 +1,55 @@
+(defwindow keybinds
+  :monitor 1
+  :geometry (geometry
+              :x "30%"
+              :y "10%"
+              :width "40%"
+              :height "80%")
+  :stacking "fg"
+  :exclusive false
+  :focusable false
+  :click-through true
+  (box
+    :class "keybinds"
+    :orientation "vertical"
+    :spacing 8
+
+    ;; Title
+    ;; (label :class "title" :text "Hyprland Keybinds")
+
+    ;; Two-column box
+    (box
+      :orientation "horizontal"
+      :spacing 0
+      ;; Left column
+      (box
+        :orientation "vertical"
+        :spacing 4
+        (label :class "key-row" :text "SUPER + Q → Terminal")
+        (label :class "key-row" :text "SUPER + C → Close Window")
+        (label :class "key-row" :text "SUPER + M → Exit Hyprland")
+        (label :class "key-row" :text "SUPER + E → File Manager")
+        (label :class "key-row" :text "SUPER + V → Toggle Floating")
+        (label :class "key-row" :text "SUPER + R → Rofi Menu")
+        (label :class "key-row" :text "SUPER + P → Pseudo")
+        (label :class "key-row" :text "SUPER + ALT + F → Fullestscreen")
+        (label :class "key-row" :text "SUPER + F → Firefox")
+      )
+
+      ;; Right column
+      (box
+        :orientation "vertical"
+        :spacing 4
+        (label :class "key-row" :text "SUPER + Z → Edit Hyprland Config")
+        (label :class "key-row" :text "SUPER + H → ChatGPT")
+        (label :class "key-row" :text "SUPER + SHIFT + F → Fullscreen")
+        (label :class "key-row" :text "SUPER + SHIFT + S → Screenshot")
+        (label :class "key-row" :text "SUPER + D → Open .config")
+        (label :class "key-row" :text "SUPER + L → Rofi Drun")
+        (label :class "key-row" :text "SUPER + W → Restart Waybar")
+        (label :class "key-row" :text "SUPER + N → Netflix")
+        (label :class "key-row" :text "SUPER + S → Toggle Keybinds Window")
+      )
+    )
+  )
+)
