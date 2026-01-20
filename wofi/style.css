@@ -1,0 +1,79 @@
+window {
+margin: 0px;
+border: none;
+border-radius: 5px;
+background-color: #282a36;
+background-color: transparent;
+overflow: hidden;
+}
+
+#input {
+margin: 5px;
+border: none;
+border-radius: 5px;
+color: #f8f8f2;
+background-color: #44475a;
+overflow: hidden;
+}
+
+#inner-box {
+margin: 5px;
+border: none;
+background-color: #282a36;
+overflow: hidden;
+}
+
+#outer-box {
+margin: 10px;
+border: 2px solid rgba(33,204,255,0.93);
+border-radius: 5px;
+background-color: #282a36;
+overflow: hidden;
+}
+
+#scroll {
+margin: 0px;
+border: none;
+}
+
+#text {
+margin: 5px;
+border: none;
+color: #f8f8f2;
+cursor: pointer;
+} 
+
+#entry {
+margin: 0px;
+border: none;
+border-radius: 0px;
+background-color: #282a36;
+}
+
+#entry.activatable #text {
+color: #f8f8f2;
+}
+
+#entry > * {
+color: #f8f8f2;
+}
+
+#text:hover {
+background-color: #44475a;
+}
+
+#entry:selected {
+background-color: #44475a;
+}
+
+#entry:hover {
+background-color: #44475a;
+}
+
+#entry:selected #text {
+font-weight: bold;
+}
+
+#entry:not(.activatable) {
+border-radius: 5px;
+}
